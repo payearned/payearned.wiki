@@ -1,0 +1,1 @@
+Secure your project's legal foundation with **[AIA Construction Contracts](https://payearned.com/)** from PayEarned.com. Ensure clarity and compliance in every contractual aspect of your construction ventures.
