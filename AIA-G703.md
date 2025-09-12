@@ -1,0 +1,3 @@
+**_[AIA G703](https://payearned.com/aia-g702-and-g703-pay-application-forms/)_** is a standardized payment application form commonly used in construction projects for reporting and certifying progress payments. It is part of the AIA (American Institute of Architects) Contract Documents and helps ensure transparency and accuracy in billing.
+
+![alt](https://payearned.com/wp-content/uploads/2024/05/dreamstime_xxl_81502072-1200x801.jpg)
