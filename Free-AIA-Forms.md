@@ -1,0 +1,3 @@
+Discover [**_Free AIA Forms_**](https://payearned.com/aia-application-and-certificate-for-payment/) with PAYearned, a streamlined solution for contractors and subcontractors to access and manage essential construction billing documents at payearned.com. Simplify payment applications, improve accuracy, and save time with easy to use, no cost AIA form templates. 
+
+![alt](https://payearned.com/wp-content/uploads/2024/05/dreamstime_xxl_99412900.jpg)
